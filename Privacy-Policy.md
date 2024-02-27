@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Batyr Malik built the DotAsScreensaver app as a Free app. This SERVICE is provided by Batyr Malik at no cost and is intended for use as is.
+Batyr Malik built the DotAsScreensaver app as an Open Source app. This SERVICE is provided by Batyr Malik at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
@@ -10,7 +10,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 **Information Collection and Use**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to 123\. The information that I request will be retained on your device and is not collected by me in any way.
+For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
 
 The app does use third-party services that may collect information used to identify you.
 
@@ -59,4 +59,4 @@ This policy is effective as of 2024-02-27
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at [email](mailto:makler.kg@gmail.com).
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at makler.kg@gmail.com.
